@@ -1,0 +1,1 @@
+export{n as bodyFromState}from"./GirEmulator-Bj5ImJ3Q.js";
