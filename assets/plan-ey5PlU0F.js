@@ -1,0 +1,1 @@
+export{n as bodyFromState}from"./GirEmulator-CppjuTDv.js";
